@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Photo</title>
+</head>
+
+<body>
+
+<h2>My Photo</h2>
+
+<img src="photo.jpg" width="300">
+
+<h3>Scan QR Code</h3>
+
+<div id="qrcode"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+new QRCode(document.getElementById("qrcode"), {
+  text: window.location.href,
+  width: 200,
+  height: 200
+});
+</script>
+
+</body>
+</html>
